@@ -1,11 +1,11 @@
 import mongoose from 'mongoose';
 
 const CompanySchema = new mongoose.Schema({
-    key: {type: String, require: true},
-    name: {type: String, require: true},
-    founder: {type: String, require: true},
-    year: {type: Number, require: true},
-    address: {type: String, require: true},
+    key: {type: String, required: true},
+    name: {type: String, required: true},
+    founder: {type: String, required: true},
+    year: {type: Number, required: true},
+    address: {type: String, required: true},
 });
 
 // CompanySchema.methods.increaseSalary = salary => {
