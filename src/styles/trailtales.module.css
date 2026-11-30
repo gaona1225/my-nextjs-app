@@ -1,0 +1,23 @@
+.container {
+    margin: 26px;
+    font-size: 14px;
+}
+
+.container p {
+    margin: 12px;
+}
+
+.comsuccess {
+    color: green;
+}
+
+.comerror {
+    color: red;
+}
+
+.controlgroup button {
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #aeaeae;
+    margin: 3px;
+}
