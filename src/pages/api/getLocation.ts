@@ -31,7 +31,7 @@ export default async function getLocation(req, res) {
                   },
                   ...myfiles.map(item => ({
                     type: 'image', uri: item.uri, mime_type: item.mimeType
-                  }))
+                  }))]
             })
             console.log('getLocationInfo:', interaction.output_text);
             return interaction;

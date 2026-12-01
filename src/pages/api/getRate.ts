@@ -31,7 +31,7 @@ export default async function getRate(req, res) {
                   },
                   ...myfiles.map(item => ({
                     type: 'image', uri: item.uri, mime_type: item.mimeType
-                  }))
+                  }))]
             })
             console.log('getRate:', interaction.output_text);
             return interaction;
